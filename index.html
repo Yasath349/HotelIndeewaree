@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>INDEEWAREE Lake View Resort | Luxury Comfort, Unforgettable Stay</title>
+    <meta name="description" content="Book your stay at INDEEWAREE Lake View Resort. Experience luxury comfort, premium amenities, and an unforgettable stay.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">INDEEWAREE.</a>
+            <div class="nav-links" id="nav-links">
+                <a href="#hero">Home</a>
+                <a href="#about">About</a>
+                <a href="#rooms">Rooms</a>
+                <a href="#amenities">Amenities</a>
+                <a href="#gallery">Gallery</a>
+                <a href="#reviews">Reviews</a>
+                <a href="#contact">Contact</a>
+            </div>
+            <a href="#booking" class="btn btn-gold nav-btn">Book Now</a>
+            <button class="mobile-menu-btn" id="mobile-menu-btn">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title animate-up" style="font-size: 3.5rem;">INDEEWAREE<br>Lake View Resort</h1>
+            <p class="hero-tagline animate-up delay-1">Luxury Comfort, Unforgettable Stay</p>
+            <div class="hero-buttons animate-up delay-2">
+                <a href="#booking" class="btn btn-gold">Book Now</a>
+                <a href="#rooms" class="btn btn-outline-white">View Rooms</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about section-padding">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-text">
+                    <h2 class="section-title">A Legacy of Luxury</h2>
+                    <p>Welcome to INDEEWAREE Lake View Resort, where elegance meets unparalleled comfort. Nestled in a serene environment, our resort offers a beautiful escape with world-class amenities and exceptional service.</p>
+                    <p>Whether you are here for business or leisure, our luxurious rooms, exquisite dining, and breathtaking views will ensure an unforgettable stay. Experience the perfect blend of modern sophistication and timeless hospitality.</p>
+                    <a href="#contact" class="btn btn-dark mt-4">Discover More</a>
+                </div>
+                <div class="about-images">
+                    <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?q=80&w=800&auto=format&fit=crop" alt="Hotel Lobby" class="about-img-1">
+                    <img src="images/standard_room.png" alt="Comfortable Room" class="about-img-2" onerror="this.src='https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?q=80&w=800&auto=format&fit=crop'">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Rooms Section -->
+    <section id="rooms" class="rooms section-padding bg-light">
+        <div class="container">
+            <div class="section-header text-center">
+                <h2 class="section-title">Our Elegant Rooms</h2>
+                <p>Choose from our meticulously designed rooms and suites.</p>
+            </div>
+            <div class="rooms-grid">
+                <!-- Room 1 -->
+                <div class="room-card">
+                    <div class="room-img-container">
+                        <img src="images/standard_room.png" alt="Standard Room" onerror="this.src='https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?q=80&w=800&auto=format&fit=crop'">
+                        <div class="room-price">$120 / night</div>
+                    </div>
+                    <div class="room-content">
+                        <h3>Standard Room</h3>
+                        <p>Perfect for solo travelers or couples, featuring modern amenities and cozy comfort.</p>
+                        <div class="room-features">
+                            <span><i class="fas fa-bed"></i> 1 Queen Bed</span>
+                            <span><i class="fas fa-user"></i> 2 Guests</span>
+                        </div>
+                        <a href="#booking" class="btn btn-outline-dark block" onclick="selectRoom('Standard Room')">Book Now</a>
+                    </div>
+                </div>
+                <!-- Room 2 -->
+                <div class="room-card">
+                    <div class="room-img-container">
+                        <img src="https://images.unsplash.com/photo-1578683010236-d716f9a3f461?q=80&w=800&auto=format&fit=crop" alt="Deluxe Room">
+                        <div class="room-price">$180 / night</div>
+                    </div>
+                    <div class="room-content">
+                        <h3>Deluxe Room</h3>
+                        <p>Spacious and elegant, offering stunning city views and premium furnishings.</p>
+                        <div class="room-features">
+                            <span><i class="fas fa-bed"></i> 1 King Bed</span>
+                            <span><i class="fas fa-user"></i> 2 Guests</span>
+                        </div>
+                        <a href="#booking" class="btn btn-outline-dark block" onclick="selectRoom('Deluxe Room')">Book Now</a>
+                    </div>
+                </div>
+                <!-- Room 3 -->
+                <div class="room-card">
+                    <div class="room-img-container">
+                        <img src="images/suite_room.png" alt="Luxury Suite" onerror="this.src='https://images.unsplash.com/photo-1591088398332-8a7791972843?q=80&w=800&auto=format&fit=crop'">
+                        <div class="room-price">$350 / night</div>
+                    </div>
+                    <div class="room-content">
+                        <h3>Luxury Suite</h3>
+                        <p>The ultimate indulgence. Expansive living area, panoramic views, and VIP services.</p>
+                        <div class="room-features">
+                            <span><i class="fas fa-bed"></i> 1 King Bed</span>
+                            <span><i class="fas fa-users"></i> 4 Guests</span>
+                        </div>
+                        <a href="#booking" class="btn btn-outline-dark block" onclick="selectRoom('Luxury Suite')">Book Now</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Amenities Section -->
+    <section id="amenities" class="amenities section-padding">
+        <div class="container">
+            <div class="section-header text-center">
+                <h2 class="section-title">Premium Amenities</h2>
+                <p>Everything you need for a comfortable and relaxing stay.</p>
+            </div>
+            <div class="amenities-grid">
+                <div class="amenity-card">
+                    <i class="fas fa-wifi"></i>
+                    <h4>Free High-Speed WiFi</h4>
+                </div>
+
+                <div class="amenity-card">
+                    <i class="fas fa-utensils"></i>
+                    <h4>Fine Dining Restaurant</h4>
+                </div>
+                <div class="amenity-card">
+                    <i class="fas fa-concierge-bell"></i>
+                    <h4>24/7 Room Service</h4>
+                </div>
+                <div class="amenity-card">
+                    <i class="fas fa-snowflake"></i>
+                    <h4>Air Conditioning</h4>
+                </div>
+                <div class="amenity-card">
+                    <i class="fas fa-parking"></i>
+                    <h4>Secure Parking</h4>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking System Section -->
+    <section id="booking" class="booking section-padding bg-dark text-white">
+        <div class="container">
+            <div class="booking-container">
+                <div class="booking-info">
+                    <h2 class="section-title text-white">Reserve Your Stay</h2>
+                    <p>Book directly with us for the best rates and exclusive perks. Our team is ready to welcome you to INDEEWAREE Lake View Resort.</p>
+                    <ul class="booking-perks">
+                        <li><i class="fas fa-check text-gold"></i> Best Rate Guarantee</li>
+                        <li><i class="fas fa-check text-gold"></i> Free Welcome Drink</li>
+                        <li><i class="fas fa-check text-gold"></i> Priority Upgrade (Subject to availability)</li>
+                    </ul>
+                </div>
+                <div class="booking-form-wrapper">
+                    <form id="booking-form" class="booking-form">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="check-in">Check-in Date *</label>
+                                <input type="date" id="check-in" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="check-out">Check-out Date *</label>
+                                <input type="date" id="check-out" required>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="guests">Guests *</label>
+                                <select id="guests" required>
+                                    <option value="1">1 Adult</option>
+                                    <option value="2" selected>2 Adults</option>
+                                    <option value="3">3 Adults</option>
+                                    <option value="4">4 Adults</option>
+                                    <option value="more">More than 4</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="room-type">Room Type *</label>
+                                <select id="room-type" required>
+                                    <option value="Standard Room">Standard Room</option>
+                                    <option value="Deluxe Room">Deluxe Room</option>
+                                    <option value="Luxury Suite">Luxury Suite</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="name">Full Name *</label>
+                            <input type="text" id="name" placeholder="John Doe" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Phone / WhatsApp Number *</label>
+                            <input type="tel" id="phone" placeholder="+1 234 567 8900" required>
+                        </div>
+                        <button type="submit" class="btn btn-gold btn-block">Confirm Booking via WhatsApp</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery section-padding">
+        <div class="container-fluid">
+            <div class="section-header text-center">
+                <h2 class="section-title">Glimpse of INDEEWAREE</h2>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="images/hero_bg.jpg" alt="Hotel Exterior">
+                </div>
+
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?q=80&w=800&auto=format&fit=crop" alt="Restaurant">
+                </div>
+                <div class="gallery-item">
+                    <img src="images/suite_room.png" alt="Suite Living Area" onerror="this.src='https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?q=80&w=800&auto=format&fit=crop'">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section id="reviews" class="reviews section-padding bg-light">
+        <div class="container">
+            <div class="section-header text-center">
+                <h2 class="section-title">Guest Experiences</h2>
+                <p>See what our guests have to say about their stay.</p>
+            </div>
+            <div class="reviews-grid">
+                <div class="review-card">
+                    <div class="stars">
+                        <i class="fas fa-star text-gold"></i>
+                        <i class="fas fa-star text-gold"></i>
+                        <i class="fas fa-star text-gold"></i>
+                        <i class="fas fa-star text-gold"></i>
+                        <i class="fas fa-star text-gold"></i>
+                    </div>
+                    <p class="review-text">"Absolutely stunning! The luxury suite was breathtaking and the service was top-notch. Will definitely return."</p>
+                    <div class="reviewer">
+                        <h4>Sarah Jenkins</h4>
+                        <span>USA</span>
+                    </div>
+                </div>
+                <div class="review-card">
+                    <div class="stars">
+                        <i class="fas fa-star text-gold"></i>
+                        <i class="fas fa-star text-gold"></i>
+                        <i class="fas fa-star text-gold"></i>
+                        <i class="fas fa-star text-gold"></i>
+                        <i class="fas fa-star text-gold"></i>
+                    </div>
+                    <p class="review-text">"The perfect weekend getaway. The restaurant food was exquisite and the atmosphere was very relaxing."</p>
+                    <div class="reviewer">
+                        <h4>David Williams</h4>
+                        <span>UK</span>
+                    </div>
+                </div>
+                <div class="review-card">
+                    <div class="stars">
+                        <i class="fas fa-star text-gold"></i>
+                        <i class="fas fa-star text-gold"></i>
+                        <i class="fas fa-star text-gold"></i>
+                        <i class="fas fa-star text-gold"></i>
+                        <i class="fas fa-star-half-alt text-gold"></i>
+                    </div>
+                    <p class="review-text">"Beautiful clean rooms and a very comfortable bed. The staff were very accommodating to our needs."</p>
+                    <div class="reviewer">
+                        <h4>Emily Chen</h4>
+                        <span>Australia</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact section-padding">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <h2 class="section-title">Get in Touch</h2>
+                    <p>Have a question? We are here to help.</p>
+                    
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Address</h4>
+                            <p>Watawandana Road, Lolugaswewa, Anuradhapura</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone-alt"></i>
+                        <div>
+                            <h4>Phone</h4>
+                            <p>+94 71 602 5946</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fab fa-whatsapp"></i>
+                        <div>
+                            <h4>WhatsApp</h4>
+                            <p>+94 71 554 6370</p>
+                            <a href="https://wa.me/94715546370" target="_blank" class="btn btn-outline-dark btn-sm mt-2">Chat with us</a>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email</h4>
+                            <p>info.indeewareehotel@gmail.com</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-map">
+                    <!-- Google Maps Embed -->
+                    <iframe src="https://maps.google.com/maps?q=Watawandana%20Road,%20Lolugaswewa,%20Anuradhapura&t=&z=13&ie=UTF8&iwloc=&output=embed" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer bg-dark text-white">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <h2>INDEEWAREE.</h2>
+                    <p>Lake View Resort</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#rooms">Our Rooms</a></li>
+                        <li><a href="#amenities">Amenities</a></li>
+                        <li><a href="#gallery">Gallery</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">Terms & Conditions</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#contact">Contact Support</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 INDEEWAREE Lake View Resort. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Main JS -->
+    <script src="js/script.js"></script>
+</body>
+</html>
